@@ -57,13 +57,9 @@ export default defineConfig(({ command }) => ({
     ignoreOutdatedRequests: true,
   },
   server: {
-  host: "0.0.0.0",
-  port: 8080,
-  strictPort: true,
-  allowedHosts: [
-    ".vercel.app",
-    "localhost",
-    ".localhost",
-  ],
-},
+    host: "0.0.0.0",
+    port: 8080,
+    strictPort: true,
+    allowedHosts: [".vercel.app", "localhost", ".localhost", ".vercel.run"],
+  },
 }));
