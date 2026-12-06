@@ -20,15 +20,9 @@ export default defineConfig(({ command }) => ({
     ...(command === "build"
       ? [
           nitro({
-            preset: "cloudflare-module",
-            output: {
-              dir: "dist",
-              serverDir: "dist/server",
-              publicDir: "dist/client",
-            },
-            cloudflare: {
-              nodeCompat: true,
-              deployConfig: true,
+            preset: "vercel",
+            rollupConfig: {
+              external: [/^@coinbase\/cdp-sdk(?:\/|$)/],
             },
           }),
         ]

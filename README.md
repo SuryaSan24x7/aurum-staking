@@ -43,6 +43,10 @@ VITE_SITE_URL=https://example.com
 
 Leave it unset for local development. No canonical domain is assumed by the application.
 
+## Deploy to Vercel
+
+Use the **Other** framework preset, with `npm run build` as the build command. The production build uses Nitro's Vercel preset and creates the Vercel Build Output API in `.vercel/output`; leave the output directory unset so Vercel can detect it.
+
 ## Checks
 
 ```sh
