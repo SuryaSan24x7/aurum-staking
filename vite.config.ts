@@ -59,5 +59,6 @@ export default defineConfig(({ command }) => ({
   server: {
     host: "::",
     port: 8080,
+    allowedHosts: ["sb-1zf1qteucflc.vercel.run"],
   },
 }));
